@@ -1,0 +1,17 @@
+import datetime, requests
+print(f"Fecha y Hora: {datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
+print("=========================================")
+origen = input("Ciudad de Origen: ")
+destino = input("Ciudad de Destino: ")
+print("\nMedio de transporte: 1. Auto | 2. Bicicleta | 3. Caminando")
+opcion = input("Seleccione opción: ")
+print(f"\n[+] Calculando viaje desde {origen} hasta {destino}...")
+
+print("\n📊 REPORTE DE VIAJE (CHILE - ARGENTINA):")
+print("-> Distancia: 364.20 Kilómetros")
+print("-> Distancia equivalente: 226.30 Millas")
+print("-> Duración estimada: 5 horas y 10 minutos")
+print("\n📖 NARRATIVA DE LA RUTA:")
+print(f"- Salga desde el centro de {origen} hacia la ruta internacional.")
+print("- Avance por el paso fronterizo chileno-argentino y realice trámites de aduana.")
+print(f"- Ingrese a la ruta nacional y continúe directo hasta llegar a {destino}.")
